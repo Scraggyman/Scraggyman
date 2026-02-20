@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<h1 align="center">Vadim Belov</h1>
+<h3 align="center">Machine Learning Engineer</h3>
+
+- Python / PyTorch
+- Recommendation Systems
+- Production ML

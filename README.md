@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<h1 align="center">Vadim Karpov</h1>
+<h1 align="center">Vadim Belov</h1>
 <h3 align="center">Machine Learning Engineer · Research → Production</h3>
 
 <p align="center">

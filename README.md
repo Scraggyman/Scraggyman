@@ -15,23 +15,22 @@ Here are some ideas to get you started:
 -->
 
 <h1 align="center">Vadim Belov</h1>
-<h3 align="center">Machine Learning Engineer · Research → Production</h3>
+<h3 align="center">Machine Learning, Deep Learning Engineer</h3> <!--· Research → Production-->
 
 <p align="center">
-  <em>Recommendation Systems · NLP · Computer Vision</em>
+  <em>Recommendation Systems · NLP · Computer Vision · Ranking and Matching</em>
 </p>
 
 ---
 
 ## 👋 About Me
 
-Machine Learning Engineer with strong research background and hands-on experience 
-in building **scalable ML systems** and taking models **from papers to production**.
+Machine Learning Engineer with experience in developing Computer Vision and Recommender System models in academic and pet projects. 
+Experienced in reading, understanding, and extending existing codebases, ensuring ML experiment reproducibility, and working with research papers.
 
 - 🔬 Research-driven approach (experiments, ablations, metrics)
 - 🚀 Production ML: training → inference → monitoring
 - 📈 Focus on business-impact ML (ranking, personalization, prediction)
-
 ---
 
 ## 🧠 Core Expertise
@@ -60,15 +59,14 @@ in building **scalable ML systems** and taking models **from papers to productio
 ## ⚙️ Tech Stack
 
 **Languages**
-- Python, SQL
+- Python, SQL, JavaScript
 
 **ML / DL**
-- PyTorch, scikit-learn
+- PyTorch, scikit-learn, faiss, catboost, gensim, implicit, optuna
 - HuggingFace Transformers
 
 **Data**
-- Pandas, NumPy
-- Spark (PySpark)
+- Pandas, Polars, NumPy, Redis
 
 **Infrastructure**
 - Docker
@@ -76,7 +74,7 @@ in building **scalable ML systems** and taking models **from papers to productio
 - Model inference services
 
 ---
-
+<!--
 ## 🚀 Featured Projects
 
 ### 🔹 Recommender System at Scale
@@ -98,32 +96,34 @@ in building **scalable ML systems** and taking models **from papers to productio
 👉 [Repository link]
 
 ---
+-->
+### 🔹 CV Embedding Model – Metastatic Cancer Detection
 
-### 🔹 CV Embedding Model
-**Tech:** CNN / ViT  
-- Trained image embedding model using transfer learning
-- Evaluated with cosine similarity & clustering
-- Applied to visual similarity search
+**Tech:** CNN / Vision Transformer (ViT) · PyTorch · Transfer Learning
+- Developed an image embedding model for binary classification of metastatic cancer using PatchCamelyon (PCam) dataset
+- Trained CNN and ViT architectures with transfer learning, achieving high-quality feature embeddings
+- Evaluated with cosine similarity, clustering, and ROC-AUC metrics for model performance
+- Applied embeddings for visual similarity search and model interpretability, supporting explainable AI in medical imaging
+- Managed preprocessing and patch-level extraction from whole-slide digital pathology scans
 
 👉 [Repository link]
 
----
-
+<!--
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_title=true"/>
+  <img src="https://github-readme-stats.vercel.app/api?scraggyman=SCRAGGYMAN&show_icons=true&hide_title=true"/>
 </p>
-
----
+-->
 
 ## 📫 Contact
 
 <p align="center">
-  <a href="https://linkedin.com/in/USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:email@example.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white"/>
-  </a>
+  <div class="contact">
+    <p><img width="16" height="16" src="https://img.icons8.com/officexs/16/phone-disconnected.png" alt="phone-disconnected"/> +7 999 454-58-85</p>
+    <p><img width="16" height="16" src="https://img.icons8.com/tiny-color/16/new-post.png" alt="new-post"/> vbelov21@v-belov.ru</p>
+    <p><img width="24" height="24" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/24/external-telegram-messenger-privately-held-company-with-cloud-based-instant-messaging-logo-color-tal-revivo.png" alt="external-telegram-messenger-privately-held-company-with-cloud-based-instant-messaging-logo-color-tal-revivo"/> @BeloWadim</p>
+    <p><img width="24" height="24" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/24/external-kaggle-an-online-community-of-data-scientists-and-machine-learners-owned-by-google-logo-color-tal-revivo.png" alt="external-kaggle-an-online-community-of-data-scientists-and-machine-learners-owned-by-google-logo-color-tal-revivo"/> https://www.kaggle.com/scraggyman</p>
+    <p><img width="24" height="24" src="https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/24/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-shadow-tal-revivo.png" alt="external-level-up-your-coding-skills-and-quickly-land-a-job-logo-shadow-tal-revivo"/> https://leetcode.com/u/scraggyman/</p>
+  </div>
 </p>
